@@ -1,0 +1,19 @@
+{
+  "name": "ledger-service",
+  "version": "1.0.0",
+  "description": "A double-entry accounting ledger API with atomic transfers, idempotency, and balance integrity guarantees.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/index.js",
+    "dev": "node --env-file-if-exists=.env --watch src/index.js",
+    "migrate": "node --env-file-if-exists=.env src/db/migrate.js",
+    "test": "node --env-file-if-exists=.env --test \"tests/**/*.test.js\""
+  },
+  "keywords": ["fintech", "ledger", "double-entry", "accounting", "payments", "postgresql"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.12.0"
+  }
+}
